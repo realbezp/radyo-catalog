@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T12:17:25Z",
+  "updated_at": "2026-12-17T21:44:57Z",
   "stations": [
     {
       "id": "cat-tr-trt-fm",
@@ -23,8 +23,8 @@
           "status": "ok",
           "source": "catalog",
           "consecutive_failures": 0,
-          "last_checked_at": "2026-12-17T12:17:25Z",
-          "last_success_at": "2026-12-17T12:17:25Z"
+          "last_checked_at": "2026-12-17T21:44:57Z",
+          "last_success_at": "2026-12-17T21:44:57Z"
         },
         {
           "url": "https://radio-trtfm.live.trt.com.tr/master.m3u8",
@@ -34,8 +34,8 @@
           "status": "ok",
           "source": "catalog",
           "consecutive_failures": 0,
-          "last_checked_at": "2026-12-17T12:17:25Z",
-          "last_success_at": "2026-12-17T12:17:25Z"
+          "last_checked_at": "2026-12-17T21:44:57Z",
+          "last_success_at": "2026-12-17T21:44:57Z"
         }
       ]
     },
@@ -60,8 +60,8 @@
           "status": "ok",
           "source": "catalog",
           "consecutive_failures": 0,
-          "last_checked_at": "2026-12-17T12:17:25Z",
-          "last_success_at": "2026-12-17T12:17:25Z"
+          "last_checked_at": "2026-12-17T21:44:57Z",
+          "last_success_at": "2026-12-17T21:44:57Z"
         }
       ]
     },
@@ -86,8 +86,8 @@
           "status": "ok",
           "source": "catalog",
           "consecutive_failures": 0,
-          "last_checked_at": "2026-12-17T12:17:25Z",
-          "last_success_at": "2026-12-17T12:17:25Z"
+          "last_checked_at": "2026-12-17T21:44:57Z",
+          "last_success_at": "2026-12-17T21:44:57Z"
         }
       ]
     },
@@ -112,8 +112,8 @@
           "status": "ok",
           "source": "catalog",
           "consecutive_failures": 0,
-          "last_checked_at": "2026-12-17T12:17:25Z",
-          "last_success_at": "2026-12-17T12:17:25Z"
+          "last_checked_at": "2026-12-17T21:44:57Z",
+          "last_success_at": "2026-12-17T21:44:57Z"
         }
       ]
     },
@@ -138,8 +138,8 @@
           "status": "ok",
           "source": "catalog",
           "consecutive_failures": 0,
-          "last_checked_at": "2026-12-17T12:17:25Z",
-          "last_success_at": "2026-12-17T12:17:25Z"
+          "last_checked_at": "2026-12-17T21:44:57Z",
+          "last_success_at": "2026-12-17T21:44:57Z"
         }
       ]
     },
@@ -164,8 +164,8 @@
           "status": "ok",
           "source": "catalog",
           "consecutive_failures": 0,
-          "last_checked_at": "2026-12-17T12:17:25Z",
-          "last_success_at": "2026-12-17T12:17:25Z"
+          "last_checked_at": "2026-12-17T21:44:57Z",
+          "last_success_at": "2026-12-17T21:44:57Z"
         }
       ]
     },
@@ -190,8 +190,8 @@
           "status": "ok",
           "source": "catalog",
           "consecutive_failures": 0,
-          "last_checked_at": "2026-12-17T12:17:25Z",
-          "last_success_at": "2026-12-17T12:17:25Z"
+          "last_checked_at": "2026-12-17T21:44:57Z",
+          "last_success_at": "2026-12-17T21:44:57Z"
         }
       ]
     },
@@ -216,8 +216,8 @@
           "status": "ok",
           "source": "catalog",
           "consecutive_failures": 0,
-          "last_checked_at": "2026-12-17T12:17:25Z",
-          "last_success_at": "2026-12-17T12:17:25Z"
+          "last_checked_at": "2026-12-17T21:44:57Z",
+          "last_success_at": "2026-12-17T21:44:57Z"
         },
         {
           "url": "https://ssldyg.radyotvonline.com/smil/smil:kralfm.smil/playlist.m3u8",
@@ -227,8 +227,8 @@
           "status": "ok",
           "source": "catalog",
           "consecutive_failures": 0,
-          "last_checked_at": "2026-12-17T12:17:25Z",
-          "last_success_at": "2026-12-17T12:17:25Z"
+          "last_checked_at": "2026-12-17T21:44:57Z",
+          "last_success_at": "2026-12-17T21:44:57Z"
         }
       ]
     },
@@ -253,8 +253,8 @@
           "status": "ok",
           "source": "catalog",
           "consecutive_failures": 0,
-          "last_checked_at": "2026-12-17T12:17:25Z",
-          "last_success_at": "2026-12-17T12:17:25Z"
+          "last_checked_at": "2026-12-17T21:44:57Z",
+          "last_success_at": "2026-12-17T21:44:57Z"
         }
       ]
     },
@@ -279,8 +279,8 @@
           "status": "ok",
           "source": "catalog",
           "consecutive_failures": 0,
-          "last_checked_at": "2026-12-17T12:17:25Z",
-          "last_success_at": "2026-12-17T12:17:25Z"
+          "last_checked_at": "2026-12-17T21:44:57Z",
+          "last_success_at": "2026-12-17T21:44:57Z"
         }
       ]
     },
@@ -305,8 +305,8 @@
           "status": "ok",
           "source": "radio_browser_auto",
           "consecutive_failures": 0,
-          "last_checked_at": "2026-12-17T12:17:25Z",
-          "last_success_at": "2026-12-17T12:17:25Z"
+          "last_checked_at": "2026-12-17T21:44:57Z",
+          "last_success_at": "2026-12-17T21:44:57Z"
         },
         {
           "url": "http://27943.live.streamtheworld.com:3690/JOY_FMAAC_SC",
@@ -315,8 +315,8 @@
           "codec": "AAC",
           "status": "failed",
           "source": "catalog",
-          "consecutive_failures": 11,
-          "last_checked_at": "2026-12-17T12:17:25Z",
+          "consecutive_failures": 12,
+          "last_checked_at": "2026-12-17T21:44:57Z",
           "last_success_at": "2026-12-10T02:18:28Z"
         }
       ]
@@ -342,8 +342,8 @@
           "status": "ok",
           "source": "catalog",
           "consecutive_failures": 0,
-          "last_checked_at": "2026-12-17T12:17:25Z",
-          "last_success_at": "2026-12-17T12:17:25Z"
+          "last_checked_at": "2026-12-17T21:44:57Z",
+          "last_success_at": "2026-12-17T21:44:57Z"
         }
       ]
     },
@@ -368,8 +368,8 @@
           "status": "ok",
           "source": "catalog",
           "consecutive_failures": 0,
-          "last_checked_at": "2026-12-17T12:17:25Z",
-          "last_success_at": "2026-12-17T12:17:25Z"
+          "last_checked_at": "2026-12-17T21:44:57Z",
+          "last_success_at": "2026-12-17T21:44:57Z"
         }
       ]
     },
@@ -394,8 +394,8 @@
           "status": "ok",
           "source": "catalog",
           "consecutive_failures": 0,
-          "last_checked_at": "2026-12-17T12:17:25Z",
-          "last_success_at": "2026-12-17T12:17:25Z"
+          "last_checked_at": "2026-12-17T21:44:57Z",
+          "last_success_at": "2026-12-17T21:44:57Z"
         }
       ]
     },
@@ -420,8 +420,8 @@
           "status": "ok",
           "source": "catalog",
           "consecutive_failures": 0,
-          "last_checked_at": "2026-12-17T12:17:25Z",
-          "last_success_at": "2026-12-17T12:17:25Z"
+          "last_checked_at": "2026-12-17T21:44:57Z",
+          "last_success_at": "2026-12-17T21:44:57Z"
         },
         {
           "url": "http://28993.live.streamtheworld.com:3690/SUPER_FMAAC_SC",
@@ -431,8 +431,8 @@
           "status": "ok",
           "source": "catalog",
           "consecutive_failures": 0,
-          "last_checked_at": "2026-12-17T12:17:25Z",
-          "last_success_at": "2026-12-17T12:17:25Z"
+          "last_checked_at": "2026-12-17T21:44:57Z",
+          "last_success_at": "2026-12-17T21:44:57Z"
         }
       ]
     },
@@ -457,8 +457,8 @@
           "status": "ok",
           "source": "radio_browser_auto",
           "consecutive_failures": 0,
-          "last_checked_at": "2026-12-17T12:17:25Z",
-          "last_success_at": "2026-12-17T12:17:25Z"
+          "last_checked_at": "2026-12-17T21:44:57Z",
+          "last_success_at": "2026-12-17T21:44:57Z"
         },
         {
           "url": "http://29083.live.streamtheworld.com:3690/METRO_FMAAC_SC",
@@ -467,8 +467,8 @@
           "codec": "AAC",
           "status": "failed",
           "source": "catalog",
-          "consecutive_failures": 10,
-          "last_checked_at": "2026-12-17T12:17:25Z",
+          "consecutive_failures": 11,
+          "last_checked_at": "2026-12-17T21:44:57Z",
           "last_success_at": "2026-12-10T21:54:30Z"
         }
       ]
@@ -494,8 +494,8 @@
           "status": "ok",
           "source": "radio_browser_auto",
           "consecutive_failures": 0,
-          "last_checked_at": "2026-12-17T12:17:25Z",
-          "last_success_at": "2026-12-17T12:17:25Z"
+          "last_checked_at": "2026-12-17T21:44:57Z",
+          "last_success_at": "2026-12-17T21:44:57Z"
         },
         {
           "url": "http://22593.live.streamtheworld.com/VIRGIN_RADIO_SC",
@@ -505,8 +505,8 @@
           "status": "ok",
           "source": "catalog",
           "consecutive_failures": 0,
-          "last_checked_at": "2026-12-17T12:17:25Z",
-          "last_success_at": "2026-12-17T12:17:25Z"
+          "last_checked_at": "2026-12-17T21:44:57Z",
+          "last_success_at": "2026-12-17T21:44:57Z"
         }
       ]
     },
@@ -531,8 +531,8 @@
           "status": "ok",
           "source": "catalog",
           "consecutive_failures": 0,
-          "last_checked_at": "2026-12-17T12:17:25Z",
-          "last_success_at": "2026-12-17T12:17:25Z"
+          "last_checked_at": "2026-12-17T21:44:57Z",
+          "last_success_at": "2026-12-17T21:44:57Z"
         }
       ]
     },
@@ -557,8 +557,8 @@
           "status": "ok",
           "source": "catalog",
           "consecutive_failures": 0,
-          "last_checked_at": "2026-12-17T12:17:25Z",
-          "last_success_at": "2026-12-17T12:17:25Z"
+          "last_checked_at": "2026-12-17T21:44:57Z",
+          "last_success_at": "2026-12-17T21:44:57Z"
         }
       ]
     },
@@ -583,8 +583,8 @@
           "status": "ok",
           "source": "catalog",
           "consecutive_failures": 0,
-          "last_checked_at": "2026-12-17T12:17:25Z",
-          "last_success_at": "2026-12-17T12:17:25Z"
+          "last_checked_at": "2026-12-17T21:44:57Z",
+          "last_success_at": "2026-12-17T21:44:57Z"
         }
       ]
     }
